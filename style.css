@@ -1,0 +1,90 @@
+html{
+    color: rgba(255, 255, 255, 0.944);
+    font-size: 9px;
+    overflow-wrap: break-word;
+}
+
+body{
+    background-image: url(bg.gif);
+    background-attachment:fixed;
+    background-size:cover;
+    background-repeat:no-repeat;
+    font-size: 2rem;
+}
+
+.head{
+     background-color: #1a120b92;
+     width:100%;
+    padding: 30px;
+    border-radius: 50px;
+    text-align: center;
+    letter-spacing: 3px;
+    overflow-x: auto;
+  font-family: "Zen Dots", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+    
+}
+
+.subhead{
+    background-color: #1a120bde;
+    font-family: monospace;
+    text-align: center;
+    
+}
+
+.para{
+    background-color: #282a3aba;
+    text-shadow: 5px 5px 5px;
+    border-radius: 50px;
+    margin-left: auto;
+    margin-right: auto;
+    letter-spacing: 3px;
+    overflow-x: auto;
+    padding: 20px;
+    text-align: center;
+    
+}
+
+.para2{
+    background-color: #282a3aba;
+    text-shadow: 8px 8px 8px;
+    letter-spacing: 3px;
+    border-radius: 30px;
+    padding: 20px;
+    overflow-x: auto;
+    width: fit-content;
+}
+
+.img1{
+       background-color: #282a3aba;
+     text-shadow: 5px 5px 5px;
+    text-align: center;
+    letter-spacing: 3px;  
+    border-radius: 15px;
+    
+
+}
+
+.button{
+    background-color: rgba(255, 255, 255, 0.418);
+    padding: 10px;
+    border-radius: 10px;
+    width: fit-content;
+    font-weight: bolder;
+    text-decoration: none;
+
+
+}
+
+a{
+    text-decoration: none;
+    color: white;
+}
+
+
+
+
+
+
+
